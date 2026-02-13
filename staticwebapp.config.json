@@ -1,0 +1,27 @@
+{
+  "routes": [
+    {
+      "route": "/*",
+      "serve": "/generator v2.0.html",
+      "statusCode": 200
+    }
+  ],
+  "navigationFallback": {
+    "rewrite": "/generator v2.0.html",
+    "exclude": [".{css,scss,js,json,png,gif,jpg,jpeg,svg,woff,woff2}"]
+  },
+  "mimeTypes": {
+    ".json": "application/json",
+    ".wasm": "application/wasm"
+  },
+  "defaultErrorPage": "/generator v2.0.html",
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/generator v2.0.html",
+      "statusCode": 200
+    }
+  },
+  "globalHeaders": {
+    "cache-control": "public, max-age=300"
+  }
+}

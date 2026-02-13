@@ -1,0 +1,66 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node (jeśli któryś dzień będzie backend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.AppleDouble
+.AppleDB
+.LSOverride
+
+# Backups
+*.backup
+*.bak
+*-backup-*
+
+# Tmp
+tmp/
+temp/
+*.tmp
+
+# IDE temp files
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Local scripts (keep but don't sync)
+# Uncomment if you want to keep these locally but not push
+# local-scripts/
+# private/
